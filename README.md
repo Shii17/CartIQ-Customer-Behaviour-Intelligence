@@ -128,4 +128,4 @@ Ten business questions answered using SQL:
 
 **Shivani Prasad**  
 Aspiring Data Analyst  
-[LinkedIn]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/shivani-prasad-48b48b272/)) • [GitHub](https://github.com/Shii17)
+[LinkedIn](https://linkedin.com/in/your-profile](https://www.linkedin.com/in/shivani-prasad-48b48b272/) • [GitHub](https://github.com/Shii17)
